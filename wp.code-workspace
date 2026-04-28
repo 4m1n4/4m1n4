@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "Wp",
+			"path": "../../Wp"
+		},
+		{
+			"name": "VGimages",
+			"path": "VGimages"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Wp"
+	}
+}
